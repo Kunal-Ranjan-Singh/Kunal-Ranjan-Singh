@@ -38,9 +38,6 @@ A Next.js-based application that acts as a personalized career guide. I built th
 **Insurance Claim Automation**
 An automation tool leveraging RAG (Retrieval-Augmented Generation) to streamline insurance claim processing. It uses document retrieval to verify and process claims efficiently.
 
-**Automated Data Labeling Workflow**
-Currently working on a system that uses Active Learning to automate data labeling, reducing the manual effort required for training ML models.
-
 ### 🎯 Goals
 
 I am focused on honing my skills in backend engineering and system design. My goal is to build robust software solutions that handle real-world scale and complexity.
